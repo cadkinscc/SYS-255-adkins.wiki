@@ -12,5 +12,6 @@ Step two: systemctl start firewalld
 **DOMAIN JOIN**
 
 command=realm join --user@domain domain
+
 user= a domain admin account
 domain= the domain you want to join
